@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Messaging App</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- MongoDB-style theme -->
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              // MongoDB-inspired greens
+              mongoGreen: "#00ED64",
+              mongoGreenSoft: "#b7f7d3",
+
+              // Light mode
+              lightBg: "#ffffff",
+              lightCard: "#f8f9fa",
+              lightText: "#0f172a",
+
+              // Dark mode
+              darkBg: "#001E2B",
+              darkCard: "#0A2A3A",
+              darkText: "#e5e7eb",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-lightBg dark:bg-darkBg text-lightText dark:text-darkText transition-colors duration-500">
+    <div id="root"></div>
+  </body>
+</html>
